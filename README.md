@@ -1,11 +1,11 @@
-# Beyond Accuracy: Reliability of Imbalance-Handling Strategies for Fine-Grained Emotion Classification
+# Beyond Accuracy: Predictive Reliability Across Model Architectures and Training Strategies in Fine-Grained Emotion Classification
 
 [![SSRN](https://img.shields.io/badge/SSRN-7212702-blue)](https://ssrn.com/abstract=7212702)
 [![DOI](https://img.shields.io/badge/DOI-10.2139%2Fssrn.7212702-blue)](https://doi.org/10.2139/ssrn.7212702)
 
 This repository contains the code for the study:
 
-**Beyond Accuracy: Reliability of Imbalance-Handling Strategies for Fine-Grained Emotion Classification**
+**Beyond Accuracy: Predictive Reliability Across Model Architectures and Training Strategies in Fine-Grained Emotion Classification**
 
 ## Paper
 

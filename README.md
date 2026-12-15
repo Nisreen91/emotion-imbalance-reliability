@@ -113,11 +113,11 @@ Holm-adjusted tests show that focal loss significantly increases ECE for both mo
 | File | Contents | Manuscript item |
 |---|---|---|
 | `all_metrics.json` | All metrics and fitted temperatures for every run | Source for all results |
-| `summary_metrics.csv`, `summary_pretty.csv` | Mean and standard deviation of raw metrics | Table 4 |
-| `temperature_scaling.csv` | Metrics before and after temperature scaling | Table 5 |
-| `reliability_diagrams.png` | Reliability diagrams (seed 13) | Figure 3 |
-| `risk_coverage.png` | Risk-coverage curves (seed 13) | Figure 4 |
-| `confusion_matrices.png` | Confusion matrices (seed 13) | Figure 5 |
+| `summary_metrics.csv`, `summary_pretty.csv` | Mean and standard deviation of raw metrics | Table 5 |
+| `temperature_scaling.csv` | Metrics before and after temperature scaling | Table 6 |
+| `reliability_diagrams.png` | Reliability diagrams (seed 13) | Figure 2 |
+| `risk_coverage.png` | Risk-coverage curves (seed 13) | Figure 3 |
+| `confusion_matrices.png` | Confusion matrices (seed 13) | Figure 4 |
 | `confusion_counts.csv` | Confusion counts averaged over five seeds | Section 4.6 |
 | `confidence_gap.csv` | Exploratory confidence gaps (seed 13 only) | Not used in the manuscript |
 

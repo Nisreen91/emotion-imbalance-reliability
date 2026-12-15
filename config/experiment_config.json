@@ -1,0 +1,56 @@
+{
+  "source": "Values transcribed from emotion_reliability.py",
+  "dataset": {
+    "name": "dair-ai/emotion",
+    "configuration": "unsplit",
+    "raw_messages": 416809,
+    "exact_duplicates_removed": 22987,
+    "messages_after_deduplication": 393822,
+    "balanced_subset_per_class": 4200,
+    "balanced_subset_total": 25200
+  },
+  "label_ids": {"sadness": 0, "joy": 1, "love": 2, "anger": 3, "fear": 4, "surprise": 5},
+  "split": {
+    "subset_and_split_seed": 0,
+    "held_out_fraction": 0.2,
+    "training_messages": 20160,
+    "held_out_messages": 5040,
+    "calibration_messages_per_seed": 2520,
+    "evaluation_messages_per_seed": 2520,
+    "calibration_evaluation_division": "random halves, redrawn for each training seed"
+  },
+  "seeds": [13, 42, 123, 7, 99],
+  "strategies": {
+    "subsampling": "cross-entropy on the balanced subset",
+    "weights": "class-weighted cross-entropy; weights are uniform (1.0) on the balanced subset",
+    "focal": "focal loss, gamma = 2.0, no class weights"
+  },
+  "max_sequence_length": 64,
+  "batch_size": 64,
+  "models": {
+    "BiLSTM": {
+      "vocabulary_size": 5000,
+      "embedding_dim": 64,
+      "hidden_units_per_direction": 64,
+      "pooling": "mean over time steps",
+      "dropout": null,
+      "epochs": 6,
+      "optimizer": "Adam",
+      "learning_rate": 0.001
+    },
+    "DistilBERT": {
+      "checkpoint": "distilbert-base-uncased",
+      "epochs": 3,
+      "optimizer": "AdamW",
+      "learning_rate": 5e-05
+    }
+  },
+  "ece_bins": 15,
+  "temperature_scaling": {
+    "optimizer": "L-BFGS",
+    "learning_rate": 0.01,
+    "max_iterations": 200,
+    "objective": "negative log-likelihood on the calibration half"
+  },
+  "hardware": "NVIDIA A100-SXM4-40GB (Google Colab)"
+}

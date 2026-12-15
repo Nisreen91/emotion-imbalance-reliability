@@ -1,0 +1,13 @@
+# Packages imported by emotion_reliability.py and the analysis scripts.
+# Exact versions were not recorded for the original Google Colab run, so none are pinned.
+# emotion_reliability.py needs pandas below 3: later versions return read-only index arrays,
+# which stops the stratified split.
+numpy
+pandas<3
+matplotlib
+torch
+scikit-learn
+scipy
+transformers
+datasets
+accelerate
